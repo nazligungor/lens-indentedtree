@@ -21,7 +21,7 @@
     "mustache": "^2.2.1",
     "mustache-loader": "^0.3.1",
     "sinon": "^7.3.2",
-    "unzipper": "0.10.1",
+    "unzipper": "0.12.5",
     "validate-npm-package-name": "^3.0.0"
   },
   "devDependencies": {
